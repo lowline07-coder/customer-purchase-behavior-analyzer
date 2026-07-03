@@ -28,16 +28,6 @@ combining customer, sales, and product data from CSV, JSON, and SQL sources into
 7. **Final Dataset Preparation** — merge everything, before/after report
 8. **Bonus** — auto-generated EDA report via `ydata-profiling`
 
-## How to Run
-
-```bash
-pip install pandas numpy scikit-learn scipy nbformat nbclient ipykernel
-# optional, for the bonus EDA report:
-pip install ydata-profiling
-
-jupyter nbconvert --to notebook --execute main.ipynb
-```
-
 The notebook writes `final_cleaned_dataset.csv` to the repo root when run.
 
 ## Output
